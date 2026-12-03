@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, my name is Octavio Guevara</h1>
-<h3 align="center">I have some experience in web and desktop application programming..</h3>
+<h3 align="center">I have some experience in web and desktop application programming. https://linktr.ee/soldier2075 .</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=proyectosoctavio&label=Profile%20views&color=0e75b6&style=flat" alt="proyectosoctavio" /> </p>
 
